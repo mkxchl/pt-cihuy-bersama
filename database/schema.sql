@@ -94,3 +94,11 @@ CREATE TABLE IF NOT EXISTS kontak_hrd (
   PRIMARY KEY (id),
   KEY idx_kontak_hrd_tanggal (dibuat_pada)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS sesi_php (
+  id VARCHAR(128) NOT NULL,
+  data MEDIUMBLOB NOT NULL,
+  diperbarui INT UNSIGNED NOT NULL,
+  PRIMARY KEY (id),
+  KEY idx_sesi_diperbarui (diperbarui)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
